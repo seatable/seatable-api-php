@@ -1,4 +1,4 @@
-# # TriggerRunPeriodicallyOnRecordsMeetPerWeek
+# TriggerRunPeriodicallyOnRecordsMeetPerWeek
 
 ## Properties
 

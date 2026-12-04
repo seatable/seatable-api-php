@@ -1,4 +1,4 @@
-# # FiltersText
+# FiltersText
 
 ## Properties
 

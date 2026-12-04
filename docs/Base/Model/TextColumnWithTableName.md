@@ -1,4 +1,4 @@
-# # TextColumnWithTableName
+# TextColumnWithTableName
 
 ## Properties
 

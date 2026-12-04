@@ -1,4 +1,4 @@
-# # HasAllOf
+# HasAllOf
 
 ## Properties
 

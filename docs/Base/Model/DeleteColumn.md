@@ -1,4 +1,4 @@
-# # DeleteColumn
+# DeleteColumn
 
 ## Properties
 

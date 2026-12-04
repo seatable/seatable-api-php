@@ -1,4 +1,4 @@
-# # StringFilterPredicate
+# StringFilterPredicate
 
 ## Properties
 

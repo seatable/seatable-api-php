@@ -1,4 +1,4 @@
-# # GetBaseAssetSize200Response
+# GetBaseAssetSize200Response
 
 ## Properties
 

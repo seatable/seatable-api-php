@@ -1,4 +1,4 @@
-# # DoesNotContain
+# DoesNotContain
 
 ## Properties
 

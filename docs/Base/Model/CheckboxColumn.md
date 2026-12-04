@@ -1,4 +1,4 @@
-# # CheckboxColumn
+# CheckboxColumn
 
 ## Properties
 

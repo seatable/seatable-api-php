@@ -1,4 +1,4 @@
-# # CreatorFilterPredicate
+# CreatorFilterPredicate
 
 ## Properties
 

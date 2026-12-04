@@ -1,4 +1,4 @@
-# # TriggerRunPeriodicallyCondition
+# TriggerRunPeriodicallyCondition
 
 ## Properties
 

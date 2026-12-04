@@ -1,4 +1,4 @@
-# # GetBaseAttachmentUploadLink200Response
+# GetBaseAttachmentUploadLink200Response
 
 ## Properties
 

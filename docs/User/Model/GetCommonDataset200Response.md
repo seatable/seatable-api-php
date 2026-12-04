@@ -1,4 +1,4 @@
-# # GetCommonDataset200Response
+# GetCommonDataset200Response
 
 ## Properties
 

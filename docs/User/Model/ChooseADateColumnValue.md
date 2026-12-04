@@ -1,4 +1,4 @@
-# # ChooseADateColumnValue
+# ChooseADateColumnValue
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # QuerySQL400Response
+# QuerySQL400Response
 
 ## Properties
 

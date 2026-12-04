@@ -1,4 +1,4 @@
-# # GetSystemInformation200Response
+# GetSystemInformation200Response
 
 ## Properties
 

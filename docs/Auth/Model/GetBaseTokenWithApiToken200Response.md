@@ -1,4 +1,4 @@
-# # GetBaseTokenWithApiToken200Response
+# GetBaseTokenWithApiToken200Response
 
 ## Properties
 

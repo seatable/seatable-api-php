@@ -1,4 +1,4 @@
-# # ActionLookupAndCopyTableCondition
+# ActionLookupAndCopyTableCondition
 
 ## Properties
 

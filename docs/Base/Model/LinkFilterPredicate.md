@@ -1,4 +1,4 @@
-# # LinkFilterPredicate
+# LinkFilterPredicate
 
 ## Properties
 

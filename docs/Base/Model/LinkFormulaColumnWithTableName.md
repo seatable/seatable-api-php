@@ -1,4 +1,4 @@
-# # LinkFormulaColumnWithTableName
+# LinkFormulaColumnWithTableName
 
 ## Properties
 

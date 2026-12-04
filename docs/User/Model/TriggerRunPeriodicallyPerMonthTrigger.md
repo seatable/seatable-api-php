@@ -1,4 +1,4 @@
-# # TriggerRunPeriodicallyPerMonthTrigger
+# TriggerRunPeriodicallyPerMonthTrigger
 
 ## Properties
 

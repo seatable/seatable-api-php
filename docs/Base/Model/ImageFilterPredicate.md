@@ -1,4 +1,4 @@
-# # ImageFilterPredicate
+# ImageFilterPredicate
 
 ## Properties
 

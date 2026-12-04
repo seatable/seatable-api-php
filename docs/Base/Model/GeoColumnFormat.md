@@ -1,4 +1,4 @@
-# # GeoColumnFormat
+# GeoColumnFormat
 
 ## Properties
 

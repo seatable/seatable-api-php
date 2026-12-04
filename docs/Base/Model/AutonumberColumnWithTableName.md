@@ -1,4 +1,4 @@
-# # AutonumberColumnWithTableName
+# AutonumberColumnWithTableName
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # GetPublicUserInfo200Response
+# GetPublicUserInfo200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # SqlQueryParametersInner
+# SqlQueryParametersInner
 
 ## Properties
 

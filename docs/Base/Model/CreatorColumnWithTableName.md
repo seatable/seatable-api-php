@@ -1,4 +1,4 @@
-# # CreatorColumnWithTableName
+# CreatorColumnWithTableName
 
 ## Properties
 

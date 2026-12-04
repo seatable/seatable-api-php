@@ -1,4 +1,4 @@
-# # TransferGroupRequest
+# TransferGroupRequest
 
 ## Properties
 

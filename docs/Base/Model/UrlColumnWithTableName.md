@@ -1,4 +1,4 @@
-# # UrlColumnWithTableName
+# UrlColumnWithTableName
 
 ## Properties
 

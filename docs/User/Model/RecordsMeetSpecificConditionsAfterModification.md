@@ -1,4 +1,4 @@
-# # RecordsMeetSpecificConditionsAfterModification
+# RecordsMeetSpecificConditionsAfterModification
 
 ## Properties
 

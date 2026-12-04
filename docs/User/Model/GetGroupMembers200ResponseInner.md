@@ -1,4 +1,4 @@
-# # GetGroupMembers200ResponseInner
+# GetGroupMembers200ResponseInner
 
 ## Properties
 

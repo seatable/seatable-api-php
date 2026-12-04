@@ -1,4 +1,4 @@
-# # LinkColumnFormat
+# LinkColumnFormat
 
 ## Properties
 

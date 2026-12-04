@@ -1,4 +1,4 @@
-# # CollaboratorColumnWithTableName
+# CollaboratorColumnWithTableName
 
 ## Properties
 

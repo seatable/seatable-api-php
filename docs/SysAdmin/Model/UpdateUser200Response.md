@@ -1,4 +1,4 @@
-# # UpdateUser200Response
+# UpdateUser200Response
 
 ## Properties
 

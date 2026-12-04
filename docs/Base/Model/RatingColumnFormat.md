@@ -1,4 +1,4 @@
-# # RatingColumnFormat
+# RatingColumnFormat
 
 ## Properties
 

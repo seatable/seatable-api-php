@@ -1,4 +1,4 @@
-# # AddNotificationToUserRequest
+# AddNotificationToUserRequest
 
 ## Properties
 

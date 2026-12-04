@@ -1,4 +1,4 @@
-# # RenameTable
+# RenameTable
 
 ## Properties
 

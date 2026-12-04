@@ -1,4 +1,4 @@
-# # AddNotificationRuleRequestTrigger
+# AddNotificationRuleRequestTrigger
 
 ## Properties
 

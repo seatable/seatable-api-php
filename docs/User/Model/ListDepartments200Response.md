@@ -1,4 +1,4 @@
-# # ListDepartments200Response
+# ListDepartments200Response
 
 ## Properties
 

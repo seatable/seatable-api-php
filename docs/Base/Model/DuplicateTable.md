@@ -1,4 +1,4 @@
-# # DuplicateTable
+# DuplicateTable
 
 ## Properties
 

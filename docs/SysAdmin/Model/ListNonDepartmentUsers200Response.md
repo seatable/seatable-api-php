@@ -1,4 +1,4 @@
-# # ListNonDepartmentUsers200Response
+# ListNonDepartmentUsers200Response
 
 ## Properties
 

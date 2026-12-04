@@ -1,4 +1,4 @@
-# # NewView
+# NewView
 
 ## Properties
 

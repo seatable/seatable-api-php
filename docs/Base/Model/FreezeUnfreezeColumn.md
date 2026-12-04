@@ -1,4 +1,4 @@
-# # FreezeUnfreezeColumn
+# FreezeUnfreezeColumn
 
 ## Properties
 

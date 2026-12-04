@@ -1,4 +1,4 @@
-# # ContainsFilterTerm
+# ContainsFilterTerm
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # GetComment200Response
+# GetComment200Response
 
 ## Properties
 

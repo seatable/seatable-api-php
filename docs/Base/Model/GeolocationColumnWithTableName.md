@@ -1,4 +1,4 @@
-# # GeolocationColumnWithTableName
+# GeolocationColumnWithTableName
 
 ## Properties
 

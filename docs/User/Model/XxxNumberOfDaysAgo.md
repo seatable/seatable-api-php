@@ -1,4 +1,4 @@
-# # XxxNumberOfDaysAgo
+# XxxNumberOfDaysAgo
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AddDepartmentMembersRequest
+# AddDepartmentMembersRequest
 
 ## Properties
 

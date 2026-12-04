@@ -1,4 +1,4 @@
-# # DeleteRows
+# DeleteRows
 
 ## Properties
 

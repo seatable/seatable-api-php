@@ -1,4 +1,4 @@
-# # RowAdded
+# RowAdded
 
 ## Properties
 

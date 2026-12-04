@@ -1,4 +1,4 @@
-# # FiltersCollaborator
+# FiltersCollaborator
 
 ## Properties
 

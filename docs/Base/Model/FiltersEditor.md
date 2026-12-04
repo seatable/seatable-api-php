@@ -1,4 +1,4 @@
-# # FiltersEditor
+# FiltersEditor
 
 ## Properties
 

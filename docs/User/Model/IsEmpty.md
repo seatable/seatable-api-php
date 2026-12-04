@@ -1,4 +1,4 @@
-# # IsEmpty
+# IsEmpty
 
 ## Properties
 

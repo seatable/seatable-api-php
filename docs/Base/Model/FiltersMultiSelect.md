@@ -1,4 +1,4 @@
-# # FiltersMultiSelect
+# FiltersMultiSelect
 
 ## Properties
 

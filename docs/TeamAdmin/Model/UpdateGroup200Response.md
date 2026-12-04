@@ -1,4 +1,4 @@
-# # UpdateGroup200Response
+# UpdateGroup200Response
 
 ## Properties
 

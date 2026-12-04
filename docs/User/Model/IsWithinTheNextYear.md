@@ -1,4 +1,4 @@
-# # IsWithinTheNextYear
+# IsWithinTheNextYear
 
 ## Properties
 

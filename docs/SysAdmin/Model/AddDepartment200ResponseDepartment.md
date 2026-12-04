@@ -1,4 +1,4 @@
-# # AddDepartment200ResponseDepartment
+# AddDepartment200ResponseDepartment
 
 ## Properties
 

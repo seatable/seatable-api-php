@@ -1,4 +1,4 @@
-# # GetDepartmentGroupMembersCount200Response
+# GetDepartmentGroupMembersCount200Response
 
 ## Properties
 

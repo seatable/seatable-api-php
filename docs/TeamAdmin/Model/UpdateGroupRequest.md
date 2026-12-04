@@ -1,4 +1,4 @@
-# # UpdateGroupRequest
+# UpdateGroupRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # CreateAutomationRule200Response
+# CreateAutomationRule200Response
 
 ## Properties
 

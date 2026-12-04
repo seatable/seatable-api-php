@@ -1,4 +1,4 @@
-# # SingleSelectColumn
+# SingleSelectColumn
 
 ## Properties
 

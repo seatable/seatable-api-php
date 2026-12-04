@@ -1,4 +1,4 @@
-# # MultipleSelectColumnWithTableName
+# MultipleSelectColumnWithTableName
 
 ## Properties
 

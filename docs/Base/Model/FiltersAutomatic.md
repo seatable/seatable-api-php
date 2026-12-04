@@ -1,4 +1,4 @@
-# # FiltersAutomatic
+# FiltersAutomatic
 
 ## Properties
 

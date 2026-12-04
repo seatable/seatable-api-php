@@ -1,4 +1,4 @@
-# # RowsWithTableName
+# RowsWithTableName
 
 ## Properties
 

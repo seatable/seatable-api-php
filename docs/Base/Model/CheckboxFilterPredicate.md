@@ -1,4 +1,4 @@
-# # CheckboxFilterPredicate
+# CheckboxFilterPredicate
 
 ## Properties
 

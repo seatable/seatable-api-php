@@ -1,4 +1,4 @@
-# # IsAdmin
+# IsAdmin
 
 ## Properties
 

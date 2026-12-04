@@ -1,4 +1,4 @@
-# # DuplicateTable200Response
+# DuplicateTable200Response
 
 ## Properties
 

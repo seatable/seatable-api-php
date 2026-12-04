@@ -1,4 +1,4 @@
-# # UpdateGeneralSettings200Response
+# UpdateGeneralSettings200Response
 
 ## Properties
 

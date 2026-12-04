@@ -1,4 +1,4 @@
-# # UpdateAbuseReport200Response
+# UpdateAbuseReport200Response
 
 ## Properties
 

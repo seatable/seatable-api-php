@@ -1,4 +1,4 @@
-# # ListActiveUsersByDay200Response
+# ListActiveUsersByDay200Response
 
 ## Properties
 

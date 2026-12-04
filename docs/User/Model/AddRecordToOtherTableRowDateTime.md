@@ -1,4 +1,4 @@
-# # AddRecordToOtherTableRowDateTime
+# AddRecordToOtherTableRowDateTime
 
 ## Properties
 

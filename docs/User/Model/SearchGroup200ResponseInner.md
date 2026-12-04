@@ -1,4 +1,4 @@
-# # SearchGroup200ResponseInner
+# SearchGroup200ResponseInner
 
 ## Properties
 

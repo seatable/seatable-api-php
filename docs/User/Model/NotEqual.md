@@ -1,4 +1,4 @@
-# # NotEqual
+# NotEqual
 
 ## Properties
 

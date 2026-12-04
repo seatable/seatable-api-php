@@ -1,4 +1,4 @@
-# # DeleteRow200Response
+# DeleteRow200Response
 
 ## Properties
 

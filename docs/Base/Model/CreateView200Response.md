@@ -1,4 +1,4 @@
-# # CreateView200Response
+# CreateView200Response
 
 ## Properties
 

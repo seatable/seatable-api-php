@@ -1,4 +1,4 @@
-# # MultipleSelectFilterPredicate
+# MultipleSelectFilterPredicate
 
 ## Properties
 

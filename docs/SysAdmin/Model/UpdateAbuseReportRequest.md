@@ -1,4 +1,4 @@
-# # UpdateAbuseReportRequest
+# UpdateAbuseReportRequest
 
 ## Properties
 

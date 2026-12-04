@@ -1,4 +1,4 @@
-# # TableWithRowIds
+# TableWithRowIds
 
 ## Properties
 

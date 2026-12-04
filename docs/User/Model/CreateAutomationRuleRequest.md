@@ -1,4 +1,4 @@
-# # CreateAutomationRuleRequest
+# CreateAutomationRuleRequest
 
 ## Properties
 

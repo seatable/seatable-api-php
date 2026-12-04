@@ -1,4 +1,4 @@
-# # ActionSendEmail
+# ActionSendEmail
 
 ## Properties
 

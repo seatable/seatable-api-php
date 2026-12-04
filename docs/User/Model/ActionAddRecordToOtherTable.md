@@ -1,4 +1,4 @@
-# # ActionAddRecordToOtherTable
+# ActionAddRecordToOtherTable
 
 ## Properties
 

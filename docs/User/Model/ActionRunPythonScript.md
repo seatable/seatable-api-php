@@ -1,4 +1,4 @@
-# # ActionRunPythonScript
+# ActionRunPythonScript
 
 ## Properties
 

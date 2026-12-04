@@ -1,4 +1,4 @@
-# # LongTextColumnWithTableName
+# LongTextColumnWithTableName
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # IsAnyOf
+# IsAnyOf
 
 ## Properties
 

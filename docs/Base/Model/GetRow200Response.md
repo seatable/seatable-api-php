@@ -1,4 +1,4 @@
-# # GetRow200Response
+# GetRow200Response
 
 ## Properties
 

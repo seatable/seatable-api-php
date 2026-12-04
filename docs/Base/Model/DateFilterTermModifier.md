@@ -1,4 +1,4 @@
-# # DateFilterTermModifier
+# DateFilterTermModifier
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # CreateBaseExternalLink200Response
+# CreateBaseExternalLink200Response
 
 ## Properties
 

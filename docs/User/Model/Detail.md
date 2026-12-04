@@ -1,4 +1,4 @@
-# # Detail
+# Detail
 
 ## Properties
 

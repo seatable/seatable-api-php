@@ -1,4 +1,4 @@
-# # ActionLinkRecord
+# ActionLinkRecord
 
 ## Properties
 

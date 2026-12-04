@@ -1,4 +1,4 @@
-# # ListAuditLogs200ResponseAuditLogListInnerDetail
+# ListAuditLogs200ResponseAuditLogListInnerDetail
 
 ## Properties
 

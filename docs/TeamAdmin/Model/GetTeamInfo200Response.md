@@ -1,4 +1,4 @@
-# # GetTeamInfo200Response
+# GetTeamInfo200Response
 
 ## Properties
 

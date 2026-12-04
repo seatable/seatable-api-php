@@ -1,4 +1,4 @@
-# # ActionCalculateRank
+# ActionCalculateRank
 
 ## Properties
 

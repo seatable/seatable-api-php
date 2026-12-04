@@ -1,4 +1,4 @@
-# # UsersInfo
+# UsersInfo
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # IsNoneOf
+# IsNoneOf
 
 ## Properties
 

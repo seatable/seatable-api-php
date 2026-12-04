@@ -1,4 +1,4 @@
-# # CreateUserViewShare200Response
+# CreateUserViewShare200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # SearchTeam200Response
+# SearchTeam200Response
 
 ## Properties
 

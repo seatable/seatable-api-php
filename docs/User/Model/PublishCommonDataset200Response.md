@@ -1,4 +1,4 @@
-# # PublishCommonDataset200Response
+# PublishCommonDataset200Response
 
 ## Properties
 

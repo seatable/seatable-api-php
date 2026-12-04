@@ -1,4 +1,4 @@
-# # FiltersCreator
+# FiltersCreator
 
 ## Properties
 

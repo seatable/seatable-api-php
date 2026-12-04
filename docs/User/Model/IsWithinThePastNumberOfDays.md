@@ -1,4 +1,4 @@
-# # IsWithinThePastNumberOfDays
+# IsWithinThePastNumberOfDays
 
 ## Properties
 

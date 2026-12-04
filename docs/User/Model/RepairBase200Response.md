@@ -1,4 +1,4 @@
-# # RepairBase200Response
+# RepairBase200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AuthenticationPermission
+# AuthenticationPermission
 
 ## Properties
 

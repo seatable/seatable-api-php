@@ -1,4 +1,4 @@
-# # UpdateGroupMemberRoleRequest
+# UpdateGroupMemberRoleRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # DurationColumnFormat
+# DurationColumnFormat
 
 ## Properties
 

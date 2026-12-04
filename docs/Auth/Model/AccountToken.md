@@ -1,4 +1,4 @@
-# # AccountToken
+# AccountToken
 
 ## Properties
 
