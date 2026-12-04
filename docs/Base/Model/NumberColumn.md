@@ -1,4 +1,4 @@
-# # NumberColumn
+# NumberColumn
 
 ## Properties
 

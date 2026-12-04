@@ -1,4 +1,4 @@
-# # DeleteTable
+# DeleteTable
 
 ## Properties
 

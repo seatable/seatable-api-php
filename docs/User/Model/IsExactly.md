@@ -1,4 +1,4 @@
-# # IsExactly
+# IsExactly
 
 ## Properties
 

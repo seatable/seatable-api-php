@@ -1,4 +1,4 @@
-# # AddTeamUser200Response
+# AddTeamUser200Response
 
 ## Properties
 

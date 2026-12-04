@@ -1,4 +1,4 @@
-# # FiltersLongText
+# FiltersLongText
 
 ## Properties
 

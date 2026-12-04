@@ -1,4 +1,4 @@
-# # EmailFilterPredicate
+# EmailFilterPredicate
 
 ## Properties
 

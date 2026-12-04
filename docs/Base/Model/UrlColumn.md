@@ -1,4 +1,4 @@
-# # UrlColumn
+# UrlColumn
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # FiltersPercentage
+# FiltersPercentage
 
 ## Properties
 

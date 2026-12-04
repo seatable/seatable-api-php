@@ -1,4 +1,4 @@
-# # XxxTomorrow
+# XxxTomorrow
 
 ## Properties
 

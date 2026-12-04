@@ -1,4 +1,4 @@
-# # ImageColumnWithTableName
+# ImageColumnWithTableName
 
 ## Properties
 

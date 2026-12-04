@@ -1,4 +1,4 @@
-# # IsWithinThisYear
+# IsWithinThisYear
 
 ## Properties
 

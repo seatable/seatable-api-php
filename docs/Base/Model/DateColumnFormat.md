@@ -1,4 +1,4 @@
-# # DateColumnFormat
+# DateColumnFormat
 
 ## Properties
 

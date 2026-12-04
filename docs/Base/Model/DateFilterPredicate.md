@@ -1,4 +1,4 @@
-# # DateFilterPredicate
+# DateFilterPredicate
 
 ## Properties
 

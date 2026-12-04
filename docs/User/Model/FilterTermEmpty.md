@@ -1,4 +1,4 @@
-# # FilterTermEmpty
+# FilterTermEmpty
 
 ## Properties
 

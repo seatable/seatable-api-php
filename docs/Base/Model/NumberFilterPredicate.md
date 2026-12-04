@@ -1,4 +1,4 @@
-# # NumberFilterPredicate
+# NumberFilterPredicate
 
 ## Properties
 

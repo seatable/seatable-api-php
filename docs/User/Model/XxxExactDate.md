@@ -1,4 +1,4 @@
-# # XxxExactDate
+# XxxExactDate
 
 ## Properties
 

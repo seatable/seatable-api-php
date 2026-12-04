@@ -1,4 +1,4 @@
-# # GetUser200Response
+# GetUser200Response
 
 ## Properties
 

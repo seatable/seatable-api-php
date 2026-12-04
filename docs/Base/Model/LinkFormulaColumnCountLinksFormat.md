@@ -1,4 +1,4 @@
-# # LinkFormulaColumnCountLinksFormat
+# LinkFormulaColumnCountLinksFormat
 
 ## Properties
 

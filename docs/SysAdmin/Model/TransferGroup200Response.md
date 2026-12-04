@@ -1,4 +1,4 @@
-# # TransferGroup200Response
+# TransferGroup200Response
 
 ## Properties
 

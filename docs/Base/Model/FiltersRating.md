@@ -1,4 +1,4 @@
-# # FiltersRating
+# FiltersRating
 
 ## Properties
 

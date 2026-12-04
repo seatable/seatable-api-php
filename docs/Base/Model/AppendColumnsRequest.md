@@ -1,4 +1,4 @@
-# # AppendColumnsRequest
+# AppendColumnsRequest
 
 ## Properties
 

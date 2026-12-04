@@ -1,4 +1,4 @@
-# # ArchiveView
+# ArchiveView
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # MultipleSelectColumn
+# MultipleSelectColumn
 
 ## Properties
 

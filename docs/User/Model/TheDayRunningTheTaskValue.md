@@ -1,4 +1,4 @@
-# # TheDayRunningTheTaskValue
+# TheDayRunningTheTaskValue
 
 ## Properties
 

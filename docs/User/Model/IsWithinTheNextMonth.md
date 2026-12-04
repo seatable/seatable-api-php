@@ -1,4 +1,4 @@
-# # IsWithinTheNextMonth
+# IsWithinTheNextMonth
 
 ## Properties
 

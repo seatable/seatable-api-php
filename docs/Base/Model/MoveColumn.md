@@ -1,4 +1,4 @@
-# # MoveColumn
+# MoveColumn
 
 ## Properties
 

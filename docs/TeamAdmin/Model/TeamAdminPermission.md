@@ -1,4 +1,4 @@
-# # TeamAdminPermission
+# TeamAdminPermission
 
 ## Properties
 

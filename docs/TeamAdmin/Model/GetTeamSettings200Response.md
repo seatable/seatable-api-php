@@ -1,4 +1,4 @@
-# # GetTeamSettings200Response
+# GetTeamSettings200Response
 
 ## Properties
 

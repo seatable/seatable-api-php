@@ -1,4 +1,4 @@
-# # TriggerRowAdded
+# TriggerRowAdded
 
 ## Properties
 

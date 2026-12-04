@@ -1,4 +1,4 @@
-# # UpdateInviteLinkRequest
+# UpdateInviteLinkRequest
 
 ## Properties
 

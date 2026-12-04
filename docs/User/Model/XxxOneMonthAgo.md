@@ -1,4 +1,4 @@
-# # XxxOneMonthAgo
+# XxxOneMonthAgo
 
 ## Properties
 

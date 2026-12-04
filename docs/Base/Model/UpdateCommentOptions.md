@@ -1,4 +1,4 @@
-# # UpdateCommentOptions
+# UpdateCommentOptions
 
 ## Properties
 

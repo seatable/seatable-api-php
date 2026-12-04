@@ -1,4 +1,4 @@
-# # ListShares200Response
+# ListShares200Response
 
 ## Properties
 

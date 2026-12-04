@@ -1,5 +1,7 @@
 # SeaTable\Client\SAMLApi
 
+Manage SAML settings
+
 All URIs are relative to https://cloud.seatable.io, except if the operation defines another base path.
 
 | Method | HTTP request | Description |

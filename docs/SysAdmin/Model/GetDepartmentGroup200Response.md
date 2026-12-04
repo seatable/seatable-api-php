@@ -1,4 +1,4 @@
-# # GetDepartmentGroup200Response
+# GetDepartmentGroup200Response
 
 ## Properties
 

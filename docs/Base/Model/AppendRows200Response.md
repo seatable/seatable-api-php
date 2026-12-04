@@ -1,4 +1,4 @@
-# # AppendRows200Response
+# AppendRows200Response
 
 ## Properties
 

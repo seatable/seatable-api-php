@@ -1,4 +1,4 @@
-# # ButtonColumnFormatSelectedColumnsInner
+# ButtonColumnFormatSelectedColumnsInner
 
 ## Properties
 

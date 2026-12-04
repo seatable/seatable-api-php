@@ -1,4 +1,4 @@
-# # FiltersCheckbox
+# FiltersCheckbox
 
 ## Properties
 

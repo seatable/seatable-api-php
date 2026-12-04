@@ -1,4 +1,4 @@
-# # LinkFormulaColumnLookupFormat
+# LinkFormulaColumnLookupFormat
 
 ## Properties
 

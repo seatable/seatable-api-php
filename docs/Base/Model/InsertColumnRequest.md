@@ -1,4 +1,4 @@
-# # InsertColumnRequest
+# InsertColumnRequest
 
 ## Properties
 

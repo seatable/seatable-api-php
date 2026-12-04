@@ -1,4 +1,4 @@
-# # SingleSelectFilterPredicate
+# SingleSelectFilterPredicate
 
 ## Properties
 

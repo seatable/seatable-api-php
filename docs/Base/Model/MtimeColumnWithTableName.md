@@ -1,4 +1,4 @@
-# # MtimeColumnWithTableName
+# MtimeColumnWithTableName
 
 ## Properties
 

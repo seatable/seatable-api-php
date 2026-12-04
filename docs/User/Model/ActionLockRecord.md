@@ -1,4 +1,4 @@
-# # ActionLockRecord
+# ActionLockRecord
 
 ## Properties
 

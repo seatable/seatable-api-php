@@ -1,4 +1,4 @@
-# # FiltersSingleSelect
+# FiltersSingleSelect
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # CtimeColumnWithTableName
+# CtimeColumnWithTableName
 
 ## Properties
 

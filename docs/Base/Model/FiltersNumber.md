@@ -1,4 +1,4 @@
-# # FiltersNumber
+# FiltersNumber
 
 ## Properties
 

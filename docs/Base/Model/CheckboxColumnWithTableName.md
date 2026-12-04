@@ -1,4 +1,4 @@
-# # CheckboxColumnWithTableName
+# CheckboxColumnWithTableName
 
 ## Properties
 

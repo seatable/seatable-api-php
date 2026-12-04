@@ -1,4 +1,4 @@
-# # TriggerRunPeriodicallyPerDayTrigger
+# TriggerRunPeriodicallyPerDayTrigger
 
 ## Properties
 

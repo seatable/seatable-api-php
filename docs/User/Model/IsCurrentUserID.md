@@ -1,4 +1,4 @@
-# # IsCurrentUserID
+# IsCurrentUserID
 
 ## Properties
 

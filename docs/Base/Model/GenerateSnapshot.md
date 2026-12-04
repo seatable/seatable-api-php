@@ -1,4 +1,4 @@
-# # GenerateSnapshot
+# GenerateSnapshot
 
 ## Properties
 

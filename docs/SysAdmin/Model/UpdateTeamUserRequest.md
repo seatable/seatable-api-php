@@ -1,4 +1,4 @@
-# # UpdateTeamUserRequest
+# UpdateTeamUserRequest
 
 ## Properties
 

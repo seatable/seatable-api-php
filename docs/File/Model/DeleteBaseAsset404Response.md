@@ -1,4 +1,4 @@
-# # DeleteBaseAsset404Response
+# DeleteBaseAsset404Response
 
 ## Properties
 

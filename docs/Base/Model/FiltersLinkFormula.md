@@ -1,4 +1,4 @@
-# # FiltersLinkFormula
+# FiltersLinkFormula
 
 ## Properties
 

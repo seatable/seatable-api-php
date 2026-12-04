@@ -1,4 +1,4 @@
-# # FormulaColumnFormat
+# FormulaColumnFormat
 
 ## Properties
 

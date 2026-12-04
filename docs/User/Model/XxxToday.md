@@ -1,4 +1,4 @@
-# # XxxToday
+# XxxToday
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # LinkFormulaColumnRollupFormat
+# LinkFormulaColumnRollupFormat
 
 ## Properties
 

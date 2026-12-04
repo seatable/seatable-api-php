@@ -1,4 +1,4 @@
-# # ActionCalculateDelta
+# ActionCalculateDelta
 
 ## Properties
 

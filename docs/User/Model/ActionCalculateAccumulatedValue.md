@@ -1,4 +1,4 @@
-# # ActionCalculateAccumulatedValue
+# ActionCalculateAccumulatedValue
 
 ## Properties
 

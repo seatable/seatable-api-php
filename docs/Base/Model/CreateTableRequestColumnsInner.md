@@ -1,4 +1,4 @@
-# # CreateTableRequestColumnsInner
+# CreateTableRequestColumnsInner
 
 ## Properties
 

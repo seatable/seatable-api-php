@@ -1,4 +1,4 @@
-# # AppendColumnsRequestColumnsInner
+# AppendColumnsRequestColumnsInner
 
 ## Properties
 

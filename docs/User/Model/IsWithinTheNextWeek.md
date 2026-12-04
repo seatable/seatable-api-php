@@ -1,4 +1,4 @@
-# # IsWithinTheNextWeek
+# IsWithinTheNextWeek
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # RunPeriodicallyOnRecordsMeetConditions
+# RunPeriodicallyOnRecordsMeetConditions
 
 ## Properties
 

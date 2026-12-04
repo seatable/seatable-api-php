@@ -1,4 +1,4 @@
-# # NumberColumnFormat
+# NumberColumnFormat
 
 ## Properties
 

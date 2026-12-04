@@ -1,4 +1,4 @@
-# # CreatorColumn
+# CreatorColumn
 
 ## Properties
 

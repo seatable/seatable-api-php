@@ -1,4 +1,4 @@
-# # BaseTable
+# BaseTable
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # RenameColumn
+# RenameColumn
 
 ## Properties
 

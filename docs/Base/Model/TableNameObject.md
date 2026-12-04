@@ -1,4 +1,4 @@
-# # TableNameObject
+# TableNameObject
 
 ## Properties
 

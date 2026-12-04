@@ -1,4 +1,4 @@
-# # UpdateDepartmentRequest
+# UpdateDepartmentRequest
 
 ## Properties
 

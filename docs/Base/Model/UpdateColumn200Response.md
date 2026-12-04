@@ -1,4 +1,4 @@
-# # UpdateColumn200Response
+# UpdateColumn200Response
 
 ## Properties
 

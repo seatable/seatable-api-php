@@ -1,4 +1,4 @@
-# # CreateInviteLink200Response
+# CreateInviteLink200Response
 
 ## Properties
 

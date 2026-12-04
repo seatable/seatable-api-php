@@ -1,4 +1,4 @@
-# # SelectColumnFormatOptionsInner
+# SelectColumnFormatOptionsInner
 
 ## Properties
 

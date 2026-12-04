@@ -1,4 +1,4 @@
-# # ApiTokenTemporary
+# ApiTokenTemporary
 
 ## Properties
 

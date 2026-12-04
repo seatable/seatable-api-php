@@ -1,4 +1,4 @@
-# # XDaysBeforeRunningTheTaskValue
+# XDaysBeforeRunningTheTaskValue
 
 ## Properties
 

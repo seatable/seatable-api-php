@@ -1,4 +1,4 @@
-# # UpdateDepartmentMember200ResponseMember
+# UpdateDepartmentMember200ResponseMember
 
 ## Properties
 

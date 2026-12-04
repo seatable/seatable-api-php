@@ -1,4 +1,4 @@
-# # ActionRunPeriodicallyOnRecordsInner
+# ActionRunPeriodicallyOnRecordsInner
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # SqlQueryResponse
+# SqlQueryResponse
 
 ## Properties
 

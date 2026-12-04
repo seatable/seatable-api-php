@@ -1,4 +1,4 @@
-# # DurationColumnWithTableName
+# DurationColumnWithTableName
 
 ## Properties
 

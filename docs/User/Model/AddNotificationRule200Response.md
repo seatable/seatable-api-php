@@ -1,4 +1,4 @@
-# # AddNotificationRule200Response
+# AddNotificationRule200Response
 
 ## Properties
 

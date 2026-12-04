@@ -1,4 +1,4 @@
-# # GetUploadLink200Response
+# GetUploadLink200Response
 
 ## Properties
 

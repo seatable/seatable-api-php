@@ -1,4 +1,4 @@
-# # LastModifierColumnWithTableName
+# LastModifierColumnWithTableName
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AddGroupMemberRequest
+# AddGroupMemberRequest
 
 ## Properties
 

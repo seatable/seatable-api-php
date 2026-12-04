@@ -1,4 +1,4 @@
-# # FiltersDuration
+# FiltersDuration
 
 ## Properties
 

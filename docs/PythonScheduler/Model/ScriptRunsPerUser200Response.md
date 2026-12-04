@@ -1,4 +1,4 @@
-# # ScriptRunsPerUser200Response
+# ScriptRunsPerUser200Response
 
 ## Properties
 

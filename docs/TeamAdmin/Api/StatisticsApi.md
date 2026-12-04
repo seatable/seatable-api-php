@@ -1,5 +1,7 @@
 # SeaTable\Client\StatisticsApi
 
+Retrieve statistics about system activities
+
 All URIs are relative to https://cloud.seatable.io, except if the operation defines another base path.
 
 | Method | HTTP request | Description |

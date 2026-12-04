@@ -1,4 +1,4 @@
-# # CreateTableRequest
+# CreateTableRequest
 
 ## Properties
 

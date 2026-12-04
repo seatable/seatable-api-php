@@ -1,4 +1,4 @@
-# # ImageColumn
+# ImageColumn
 
 ## Properties
 

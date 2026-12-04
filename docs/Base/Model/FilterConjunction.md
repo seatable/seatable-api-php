@@ -1,4 +1,4 @@
-# # FilterConjunction
+# FilterConjunction
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # TriggerRecordsMeetSpecificConditionsAfterModificationCondition
+# TriggerRecordsMeetSpecificConditionsAfterModificationCondition
 
 ## Properties
 

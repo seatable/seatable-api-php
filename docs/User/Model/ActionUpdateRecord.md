@@ -1,4 +1,4 @@
-# # ActionUpdateRecord
+# ActionUpdateRecord
 
 ## Properties
 

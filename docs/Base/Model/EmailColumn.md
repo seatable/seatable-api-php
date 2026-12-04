@@ -1,4 +1,4 @@
-# # EmailColumn
+# EmailColumn
 
 ## Properties
 

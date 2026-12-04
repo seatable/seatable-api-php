@@ -1,4 +1,4 @@
-# # GreaterOrEqual
+# GreaterOrEqual
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # LinkFormulaColumnFindmaxFormat
+# LinkFormulaColumnFindmaxFormat
 
 ## Properties
 

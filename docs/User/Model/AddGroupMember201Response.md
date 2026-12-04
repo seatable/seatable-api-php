@@ -1,4 +1,4 @@
-# # AddGroupMember201Response
+# AddGroupMember201Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # LinkFormulaColumnColumnData
+# LinkFormulaColumnColumnData
 
 ## Properties
 

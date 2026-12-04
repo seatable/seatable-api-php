@@ -1,4 +1,4 @@
-# # AutomaticFilterPredicate
+# AutomaticFilterPredicate
 
 ## Properties
 

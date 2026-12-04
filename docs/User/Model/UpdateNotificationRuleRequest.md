@@ -1,4 +1,4 @@
-# # UpdateNotificationRuleRequest
+# UpdateNotificationRuleRequest
 
 ## Properties
 

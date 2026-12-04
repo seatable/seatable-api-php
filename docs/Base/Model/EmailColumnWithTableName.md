@@ -1,4 +1,4 @@
-# # EmailColumnWithTableName
+# EmailColumnWithTableName
 
 ## Properties
 

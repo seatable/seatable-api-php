@@ -1,4 +1,4 @@
-# # SortsInner
+# SortsInner
 
 ## Properties
 

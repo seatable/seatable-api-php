@@ -1,4 +1,4 @@
-# # FileColumnWithTableName
+# FileColumnWithTableName
 
 ## Properties
 

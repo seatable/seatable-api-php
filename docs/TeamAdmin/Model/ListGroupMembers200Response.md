@@ -1,4 +1,4 @@
-# # ListGroupMembers200Response
+# ListGroupMembers200Response
 
 ## Properties
 

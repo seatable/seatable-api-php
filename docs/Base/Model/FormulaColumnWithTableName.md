@@ -1,4 +1,4 @@
-# # FormulaColumnWithTableName
+# FormulaColumnWithTableName
 
 ## Properties
 

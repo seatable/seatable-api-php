@@ -1,4 +1,4 @@
-# # SortType
+# SortType
 
 ## Properties
 

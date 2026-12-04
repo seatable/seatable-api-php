@@ -1,4 +1,4 @@
-# # IsWithinThisWeek
+# IsWithinThisWeek
 
 ## Properties
 

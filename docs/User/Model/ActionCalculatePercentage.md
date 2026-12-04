@@ -1,4 +1,4 @@
-# # ActionCalculatePercentage
+# ActionCalculatePercentage
 
 ## Properties
 

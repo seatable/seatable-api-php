@@ -1,4 +1,4 @@
-# # GetBigDataOperationLogs200Response
+# GetBigDataOperationLogs200Response
 
 ## Properties
 

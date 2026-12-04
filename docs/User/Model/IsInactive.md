@@ -1,4 +1,4 @@
-# # IsInactive
+# IsInactive
 
 ## Properties
 

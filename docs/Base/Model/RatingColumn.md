@@ -1,4 +1,4 @@
-# # RatingColumn
+# RatingColumn
 
 ## Properties
 

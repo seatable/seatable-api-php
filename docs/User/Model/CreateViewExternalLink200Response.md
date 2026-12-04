@@ -1,4 +1,4 @@
-# # CreateViewExternalLink200Response
+# CreateViewExternalLink200Response
 
 ## Properties
 

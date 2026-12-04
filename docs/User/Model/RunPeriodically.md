@@ -1,4 +1,4 @@
-# # RunPeriodically
+# RunPeriodically
 
 ## Properties
 

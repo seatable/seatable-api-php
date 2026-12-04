@@ -1,4 +1,4 @@
-# # ListPublicUserInfosRequest
+# ListPublicUserInfosRequest
 
 ## Properties
 

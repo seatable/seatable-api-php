@@ -1,4 +1,4 @@
-# # ActionRunPeriodicallyInner
+# ActionRunPeriodicallyInner
 
 ## Properties
 

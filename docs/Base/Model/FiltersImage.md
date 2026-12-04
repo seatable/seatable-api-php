@@ -1,4 +1,4 @@
-# # FiltersImage
+# FiltersImage
 
 ## Properties
 

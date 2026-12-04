@@ -1,4 +1,4 @@
-# # XxxOneWeekFromNow
+# XxxOneWeekFromNow
 
 ## Properties
 

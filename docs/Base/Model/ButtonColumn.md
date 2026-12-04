@@ -1,4 +1,4 @@
-# # ButtonColumn
+# ButtonColumn
 
 ## Properties
 

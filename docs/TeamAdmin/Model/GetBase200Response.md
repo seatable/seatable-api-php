@@ -1,4 +1,4 @@
-# # GetBase200Response
+# GetBase200Response
 
 ## Properties
 

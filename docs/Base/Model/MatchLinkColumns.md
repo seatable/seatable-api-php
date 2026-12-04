@@ -1,4 +1,4 @@
-# # MatchLinkColumns
+# MatchLinkColumns
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # GetAccountInfo200Response
+# GetAccountInfo200Response
 
 ## Properties
 

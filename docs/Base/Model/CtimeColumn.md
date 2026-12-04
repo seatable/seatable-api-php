@@ -1,4 +1,4 @@
-# # CtimeColumn
+# CtimeColumn
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AddPlugin200Response
+# AddPlugin200Response
 
 ## Properties
 

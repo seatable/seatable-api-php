@@ -1,4 +1,4 @@
-# # ApiToken
+# ApiToken
 
 ## Properties
 

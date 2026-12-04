@@ -1,4 +1,4 @@
-# # ImportBasefromDTableFile200Response
+# ImportBasefromDTableFile200Response
 
 ## Properties
 

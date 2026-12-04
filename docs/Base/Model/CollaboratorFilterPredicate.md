@@ -1,4 +1,4 @@
-# # CollaboratorFilterPredicate
+# CollaboratorFilterPredicate
 
 ## Properties
 

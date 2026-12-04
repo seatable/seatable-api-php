@@ -1,4 +1,4 @@
-# # ActionAddRecord
+# ActionAddRecord
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # FiltersInner
+# FiltersInner
 
 ## Properties
 

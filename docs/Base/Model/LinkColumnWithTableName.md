@@ -1,4 +1,4 @@
-# # LinkColumnWithTableName
+# LinkColumnWithTableName
 
 ## Properties
 

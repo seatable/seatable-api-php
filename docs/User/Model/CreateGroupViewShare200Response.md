@@ -1,4 +1,4 @@
-# # CreateGroupViewShare200Response
+# CreateGroupViewShare200Response
 
 ## Properties
 

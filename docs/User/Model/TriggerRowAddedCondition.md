@@ -1,4 +1,4 @@
-# # TriggerRowAddedCondition
+# TriggerRowAddedCondition
 
 ## Properties
 

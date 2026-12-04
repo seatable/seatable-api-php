@@ -1,4 +1,4 @@
-# # UpdateColumnType
+# UpdateColumnType
 
 ## Properties
 

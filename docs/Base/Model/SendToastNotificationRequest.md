@@ -1,4 +1,4 @@
-# # SendToastNotificationRequest
+# SendToastNotificationRequest
 
 ## Properties
 

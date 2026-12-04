@@ -1,4 +1,4 @@
-# # IsWithinTheNextNumberOfDays
+# IsWithinTheNextNumberOfDays
 
 ## Properties
 

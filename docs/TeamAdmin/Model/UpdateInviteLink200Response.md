@@ -1,4 +1,4 @@
-# # UpdateInviteLink200Response
+# UpdateInviteLink200Response
 
 ## Properties
 

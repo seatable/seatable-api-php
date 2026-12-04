@@ -1,4 +1,4 @@
-# # XxxNumberOfDaysFromNow
+# XxxNumberOfDaysFromNow
 
 ## Properties
 

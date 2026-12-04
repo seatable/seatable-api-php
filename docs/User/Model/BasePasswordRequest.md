@@ -1,4 +1,4 @@
-# # BasePasswordRequest
+# BasePasswordRequest
 
 ## Properties
 

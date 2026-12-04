@@ -1,4 +1,4 @@
-# # EnforceTwoFactorRequest
+# EnforceTwoFactorRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # DateColumnWithTableName
+# DateColumnWithTableName
 
 ## Properties
 
