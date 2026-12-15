@@ -64,7 +64,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => 'int',
         'workspace_id' => 'int',
         'expire_date' => 'string',
-        'ctime' => 'string'
+        'ctime' => 'string',
+        'has_password' => 'bool',
+        'description' => 'string'
     ];
 
     /**
@@ -83,7 +85,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => null,
         'workspace_id' => null,
         'expire_date' => null,
-        'ctime' => null
+        'ctime' => null,
+        'has_password' => null,
+        'description' => null
     ];
 
     /**
@@ -100,7 +104,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => false,
         'workspace_id' => false,
         'expire_date' => false,
-        'ctime' => false
+        'ctime' => false,
+        'has_password' => false,
+        'description' => false
     ];
 
     /**
@@ -197,7 +203,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => 'dtable_id',
         'workspace_id' => 'workspace_id',
         'expire_date' => 'expire_date',
-        'ctime' => 'ctime'
+        'ctime' => 'ctime',
+        'has_password' => 'has_password',
+        'description' => 'description'
     ];
 
     /**
@@ -214,7 +222,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => 'setDtableId',
         'workspace_id' => 'setWorkspaceId',
         'expire_date' => 'setExpireDate',
-        'ctime' => 'setCtime'
+        'ctime' => 'setCtime',
+        'has_password' => 'setHasPassword',
+        'description' => 'setDescription'
     ];
 
     /**
@@ -231,7 +241,9 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         'dtable_id' => 'getDtableId',
         'workspace_id' => 'getWorkspaceId',
         'expire_date' => 'getExpireDate',
-        'ctime' => 'getCtime'
+        'ctime' => 'getCtime',
+        'has_password' => 'getHasPassword',
+        'description' => 'getDescription'
     ];
 
     /**
@@ -300,6 +312,8 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('workspace_id', $data ?? [], null);
         $this->setIfExists('expire_date', $data ?? [], null);
         $this->setIfExists('ctime', $data ?? [], null);
+        $this->setIfExists('has_password', $data ?? [], null);
+        $this->setIfExists('description', $data ?? [], null);
     }
 
     /**
@@ -546,7 +560,7 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets expire_date
      *
-     * @param string|null $expire_date expire_date
+     * @param string|null $expire_date Empty if the invite link doesn't expire.
      *
      * @return self
      */
@@ -583,6 +597,60 @@ class CreateInviteLink200Response implements ModelInterface, ArrayAccess, \JsonS
             throw new \InvalidArgumentException('non-nullable ctime cannot be null');
         }
         $this->container['ctime'] = $ctime;
+
+        return $this;
+    }
+
+    /**
+     * Gets has_password
+     *
+     * @return bool|null
+     */
+    public function getHasPassword()
+    {
+        return $this->container['has_password'];
+    }
+
+    /**
+     * Sets has_password
+     *
+     * @param bool|null $has_password has_password
+     *
+     * @return self
+     */
+    public function setHasPassword($has_password)
+    {
+        if (is_null($has_password)) {
+            throw new \InvalidArgumentException('non-nullable has_password cannot be null');
+        }
+        $this->container['has_password'] = $has_password;
+
+        return $this;
+    }
+
+    /**
+     * Gets description
+     *
+     * @return string|null
+     */
+    public function getDescription()
+    {
+        return $this->container['description'];
+    }
+
+    /**
+     * Sets description
+     *
+     * @param string|null $description description
+     *
+     * @return self
+     */
+    public function setDescription($description)
+    {
+        if (is_null($description)) {
+            throw new \InvalidArgumentException('non-nullable description cannot be null');
+        }
+        $this->container['description'] = $description;
 
         return $this;
     }

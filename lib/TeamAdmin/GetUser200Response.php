@@ -66,7 +66,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => 'bool',
         'is_force_2fa' => 'bool',
         'is_active' => 'bool',
-        'is_org_admin' => 'bool'
+        'is_org_admin' => 'bool',
+        'social_auth' => 'object[]'
     ];
 
     /**
@@ -87,7 +88,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => null,
         'is_force_2fa' => null,
         'is_active' => null,
-        'is_org_admin' => null
+        'is_org_admin' => null,
+        'social_auth' => null
     ];
 
     /**
@@ -106,7 +108,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => false,
         'is_force_2fa' => false,
         'is_active' => false,
-        'is_org_admin' => false
+        'is_org_admin' => false,
+        'social_auth' => false
     ];
 
     /**
@@ -205,7 +208,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => 'has_default_device',
         'is_force_2fa' => 'is_force_2fa',
         'is_active' => 'is_active',
-        'is_org_admin' => 'is_org_admin'
+        'is_org_admin' => 'is_org_admin',
+        'social_auth' => 'social_auth'
     ];
 
     /**
@@ -224,7 +228,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => 'setHasDefaultDevice',
         'is_force_2fa' => 'setIsForce2fa',
         'is_active' => 'setIsActive',
-        'is_org_admin' => 'setIsOrgAdmin'
+        'is_org_admin' => 'setIsOrgAdmin',
+        'social_auth' => 'setSocialAuth'
     ];
 
     /**
@@ -243,7 +248,8 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         'has_default_device' => 'getHasDefaultDevice',
         'is_force_2fa' => 'getIsForce2fa',
         'is_active' => 'getIsActive',
-        'is_org_admin' => 'getIsOrgAdmin'
+        'is_org_admin' => 'getIsOrgAdmin',
+        'social_auth' => 'getSocialAuth'
     ];
 
     /**
@@ -314,6 +320,7 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
         $this->setIfExists('is_force_2fa', $data ?? [], null);
         $this->setIfExists('is_active', $data ?? [], null);
         $this->setIfExists('is_org_admin', $data ?? [], null);
+        $this->setIfExists('social_auth', $data ?? [], null);
     }
 
     /**
@@ -651,6 +658,33 @@ class GetUser200Response implements ModelInterface, ArrayAccess, \JsonSerializab
             throw new \InvalidArgumentException('non-nullable is_org_admin cannot be null');
         }
         $this->container['is_org_admin'] = $is_org_admin;
+
+        return $this;
+    }
+
+    /**
+     * Gets social_auth
+     *
+     * @return object[]|null
+     */
+    public function getSocialAuth()
+    {
+        return $this->container['social_auth'];
+    }
+
+    /**
+     * Sets social_auth
+     *
+     * @param object[]|null $social_auth social_auth
+     *
+     * @return self
+     */
+    public function setSocialAuth($social_auth)
+    {
+        if (is_null($social_auth)) {
+            throw new \InvalidArgumentException('non-nullable social_auth cannot be null');
+        }
+        $this->container['social_auth'] = $social_auth;
 
         return $this;
     }

@@ -278,7 +278,7 @@ importUsers($file): object
 
 Import Users
 
-As system administrator, you can batch import users with an Excel file, which lists the users'  - `email` as their contact email address, which is also used to login as their username; - `password` as their initial login password; - Optionally, also define their display name, role, and quota.       An example user list Excel file looks like this:  <img src=\"https://seatable.com/openapi/excel.png\">
+As system administrator, you can batch import users with an Excel file, which lists the users'  - `email` as their contact email address, which is also used to login as their username; - `password` as their initial login password; - Optionally, also define their ID, display name, role, space quota, row quota, admin status (`is_staff`), active status (`is_active`) and login ID.       An example user list Excel file looks like this:  <img src=\"https://seatable.com/openapi/excel.png\">
 
 ### Example
 

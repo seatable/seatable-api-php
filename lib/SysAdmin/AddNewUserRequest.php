@@ -60,7 +60,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => 'string',
         'name' => 'string',
         'is_staff' => 'bool',
-        'is_active' => 'bool'
+        'is_active' => 'bool',
+        'login_id' => 'string',
+        'id_in_org' => 'string',
+        'phone' => 'string'
     ];
 
     /**
@@ -75,7 +78,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => null,
         'name' => null,
         'is_staff' => null,
-        'is_active' => null
+        'is_active' => null,
+        'login_id' => null,
+        'id_in_org' => null,
+        'phone' => null
     ];
 
     /**
@@ -88,7 +94,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => false,
         'name' => false,
         'is_staff' => false,
-        'is_active' => false
+        'is_active' => false,
+        'login_id' => false,
+        'id_in_org' => false,
+        'phone' => false
     ];
 
     /**
@@ -181,7 +190,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => 'password',
         'name' => 'name',
         'is_staff' => 'is_staff',
-        'is_active' => 'is_active'
+        'is_active' => 'is_active',
+        'login_id' => 'login_id',
+        'id_in_org' => 'id_in_org',
+        'phone' => 'phone'
     ];
 
     /**
@@ -194,7 +206,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => 'setPassword',
         'name' => 'setName',
         'is_staff' => 'setIsStaff',
-        'is_active' => 'setIsActive'
+        'is_active' => 'setIsActive',
+        'login_id' => 'setLoginId',
+        'id_in_org' => 'setIdInOrg',
+        'phone' => 'setPhone'
     ];
 
     /**
@@ -207,7 +222,10 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'password' => 'getPassword',
         'name' => 'getName',
         'is_staff' => 'getIsStaff',
-        'is_active' => 'getIsActive'
+        'is_active' => 'getIsActive',
+        'login_id' => 'getLoginId',
+        'id_in_org' => 'getIdInOrg',
+        'phone' => 'getPhone'
     ];
 
     /**
@@ -272,6 +290,9 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         $this->setIfExists('name', $data ?? [], null);
         $this->setIfExists('is_staff', $data ?? [], false);
         $this->setIfExists('is_active', $data ?? [], true);
+        $this->setIfExists('login_id', $data ?? [], null);
+        $this->setIfExists('id_in_org', $data ?? [], null);
+        $this->setIfExists('phone', $data ?? [], null);
     }
 
     /**
@@ -453,6 +474,87 @@ class AddNewUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
             throw new \InvalidArgumentException('non-nullable is_active cannot be null');
         }
         $this->container['is_active'] = $is_active;
+
+        return $this;
+    }
+
+    /**
+     * Gets login_id
+     *
+     * @return string|null
+     */
+    public function getLoginId()
+    {
+        return $this->container['login_id'];
+    }
+
+    /**
+     * Sets login_id
+     *
+     * @param string|null $login_id Optional login ID. Valid only if the system configuration allows login ID.
+     *
+     * @return self
+     */
+    public function setLoginId($login_id)
+    {
+        if (is_null($login_id)) {
+            throw new \InvalidArgumentException('non-nullable login_id cannot be null');
+        }
+        $this->container['login_id'] = $login_id;
+
+        return $this;
+    }
+
+    /**
+     * Gets id_in_org
+     *
+     * @return string|null
+     */
+    public function getIdInOrg()
+    {
+        return $this->container['id_in_org'];
+    }
+
+    /**
+     * Sets id_in_org
+     *
+     * @param string|null $id_in_org The team ID of the user, could be a student's ID or employee ID. String.
+     *
+     * @return self
+     */
+    public function setIdInOrg($id_in_org)
+    {
+        if (is_null($id_in_org)) {
+            throw new \InvalidArgumentException('non-nullable id_in_org cannot be null');
+        }
+        $this->container['id_in_org'] = $id_in_org;
+
+        return $this;
+    }
+
+    /**
+     * Gets phone
+     *
+     * @return string|null
+     */
+    public function getPhone()
+    {
+        return $this->container['phone'];
+    }
+
+    /**
+     * Sets phone
+     *
+     * @param string|null $phone The phone number of the user. Only 11-digit mobile numbers starting with `1` (mainland China format) are accepted.
+     *
+     * @return self
+     */
+    public function setPhone($phone)
+    {
+        if (is_null($phone)) {
+            throw new \InvalidArgumentException('non-nullable phone cannot be null');
+        }
+        $this->container['phone'] = $phone;
 
         return $this;
     }
