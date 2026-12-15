@@ -15,4 +15,5 @@ Name | Type | Description | Notes
 **is_force_2fa** | **bool** |  | [optional]
 **is_active** | **bool** |  | [optional]
 **is_org_admin** | **bool** |  | [optional]
+**social_auth** | **object[]** |  | [optional]
 

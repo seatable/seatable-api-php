@@ -63,6 +63,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => 'string',
         'contact_email' => 'string',
         'id_in_org' => 'string',
+        'phone' => 'string',
         'unit' => 'string',
         'password' => 'string',
         'institution' => 'string',
@@ -87,6 +88,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => null,
         'contact_email' => null,
         'id_in_org' => null,
+        'phone' => null,
         'unit' => null,
         'password' => null,
         'institution' => null,
@@ -109,6 +111,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => false,
         'contact_email' => false,
         'id_in_org' => false,
+        'phone' => false,
         'unit' => false,
         'password' => false,
         'institution' => false,
@@ -211,6 +214,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => 'login_id',
         'contact_email' => 'contact_email',
         'id_in_org' => 'id_in_org',
+        'phone' => 'phone',
         'unit' => 'unit',
         'password' => 'password',
         'institution' => 'institution',
@@ -233,6 +237,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => 'setLoginId',
         'contact_email' => 'setContactEmail',
         'id_in_org' => 'setIdInOrg',
+        'phone' => 'setPhone',
         'unit' => 'setUnit',
         'password' => 'setPassword',
         'institution' => 'setInstitution',
@@ -255,6 +260,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         'login_id' => 'getLoginId',
         'contact_email' => 'getContactEmail',
         'id_in_org' => 'getIdInOrg',
+        'phone' => 'getPhone',
         'unit' => 'getUnit',
         'password' => 'getPassword',
         'institution' => 'getInstitution',
@@ -328,6 +334,7 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
         $this->setIfExists('login_id', $data ?? [], null);
         $this->setIfExists('contact_email', $data ?? [], null);
         $this->setIfExists('id_in_org', $data ?? [], null);
+        $this->setIfExists('phone', $data ?? [], null);
         $this->setIfExists('unit', $data ?? [], null);
         $this->setIfExists('password', $data ?? [], null);
         $this->setIfExists('institution', $data ?? [], null);
@@ -564,6 +571,33 @@ class UpdateUserRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
             throw new \InvalidArgumentException('non-nullable id_in_org cannot be null');
         }
         $this->container['id_in_org'] = $id_in_org;
+
+        return $this;
+    }
+
+    /**
+     * Gets phone
+     *
+     * @return string|null
+     */
+    public function getPhone()
+    {
+        return $this->container['phone'];
+    }
+
+    /**
+     * Sets phone
+     *
+     * @param string|null $phone The phone number of the user. Only 11-digit mobile numbers starting with `1` (mainland China format) are accepted.
+     *
+     * @return self
+     */
+    public function setPhone($phone)
+    {
+        if (is_null($phone)) {
+            throw new \InvalidArgumentException('non-nullable phone cannot be null');
+        }
+        $this->container['phone'] = $phone;
 
         return $this;
     }

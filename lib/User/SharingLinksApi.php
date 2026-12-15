@@ -488,20 +488,21 @@ class SharingLinksApi
      *
      * Create Invite Link
      *
-     * @param  string|null $table_name The name of the table. (optional)
-     * @param  string|null $workspace_id The workspace ID where your base is. (optional)
-     * @param  string|null $permission &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write (optional)
-     * @param  string|null $password password (optional)
+     * @param  string $table_name The name of the base. (required)
+     * @param  string $workspace_id The workspace ID where your base is. (required)
+     * @param  string $permission &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). (required)
+     * @param  string|null $password Optional password to protect the invite link. (optional)
      * @param  int|null $expire_days Add expiration period in days. Optional. (optional)
+     * @param  string|null $description Optional description of the invite link. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createInviteLink'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \SeaTable\Client\User\CreateInviteLink200Response
+     * @return \SeaTable\Client\User\CreateInviteLink200Response|\SeaTable\Client\User\CreateInviteLink400Response|\SeaTable\Client\User\CreateInviteLink404Response
      */
-    public function createInviteLink($table_name = null, $workspace_id = null, $permission = null, $password = null, $expire_days = null, string $contentType = self::contentTypes['createInviteLink'][0])
+    public function createInviteLink($table_name, $workspace_id, $permission, $password = null, $expire_days = null, $description = null, string $contentType = self::contentTypes['createInviteLink'][0])
     {
-        list($response) = $this->createInviteLinkWithHttpInfo($table_name, $workspace_id, $permission, $password, $expire_days, $contentType);
+        list($response) = $this->createInviteLinkWithHttpInfo($table_name, $workspace_id, $permission, $password, $expire_days, $description, $contentType);
         return $response;
     }
 
@@ -510,20 +511,21 @@ class SharingLinksApi
      *
      * Create Invite Link
      *
-     * @param  string|null $table_name The name of the table. (optional)
-     * @param  string|null $workspace_id The workspace ID where your base is. (optional)
-     * @param  string|null $permission &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write (optional)
-     * @param  string|null $password (optional)
+     * @param  string $table_name The name of the base. (required)
+     * @param  string $workspace_id The workspace ID where your base is. (required)
+     * @param  string $permission &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). (required)
+     * @param  string|null $password Optional password to protect the invite link. (optional)
      * @param  int|null $expire_days Add expiration period in days. Optional. (optional)
+     * @param  string|null $description Optional description of the invite link. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createInviteLink'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \SeaTable\Client\User\CreateInviteLink200Response, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \SeaTable\Client\User\CreateInviteLink200Response|\SeaTable\Client\User\CreateInviteLink400Response|\SeaTable\Client\User\CreateInviteLink404Response, HTTP status code, HTTP response headers (array of strings)
      */
-    public function createInviteLinkWithHttpInfo($table_name = null, $workspace_id = null, $permission = null, $password = null, $expire_days = null, string $contentType = self::contentTypes['createInviteLink'][0])
+    public function createInviteLinkWithHttpInfo($table_name, $workspace_id, $permission, $password = null, $expire_days = null, $description = null, string $contentType = self::contentTypes['createInviteLink'][0])
     {
-        $request = $this->createInviteLinkRequest($table_name, $workspace_id, $permission, $password, $expire_days, $contentType);
+        $request = $this->createInviteLinkRequest($table_name, $workspace_id, $permission, $password, $expire_days, $description, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -553,6 +555,18 @@ class SharingLinksApi
                 case 200:
                     return $this->handleResponseWithDataType(
                         '\SeaTable\Client\User\CreateInviteLink200Response',
+                        $request,
+                        $response,
+                    );
+                case 400:
+                    return $this->handleResponseWithDataType(
+                        '\SeaTable\Client\User\CreateInviteLink400Response',
+                        $request,
+                        $response,
+                    );
+                case 404:
+                    return $this->handleResponseWithDataType(
+                        '\SeaTable\Client\User\CreateInviteLink404Response',
                         $request,
                         $response,
                     );
@@ -588,6 +602,22 @@ class SharingLinksApi
                     );
                     $e->setResponseObject($data);
                     throw $e;
+                case 400:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\SeaTable\Client\User\CreateInviteLink400Response',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 404:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\SeaTable\Client\User\CreateInviteLink404Response',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
             }
         
 
@@ -600,19 +630,20 @@ class SharingLinksApi
      *
      * Create Invite Link
      *
-     * @param  string|null $table_name The name of the table. (optional)
-     * @param  string|null $workspace_id The workspace ID where your base is. (optional)
-     * @param  string|null $permission &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write (optional)
-     * @param  string|null $password (optional)
+     * @param  string $table_name The name of the base. (required)
+     * @param  string $workspace_id The workspace ID where your base is. (required)
+     * @param  string $permission &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). (required)
+     * @param  string|null $password Optional password to protect the invite link. (optional)
      * @param  int|null $expire_days Add expiration period in days. Optional. (optional)
+     * @param  string|null $description Optional description of the invite link. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createInviteLink'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function createInviteLinkAsync($table_name = null, $workspace_id = null, $permission = null, $password = null, $expire_days = null, string $contentType = self::contentTypes['createInviteLink'][0])
+    public function createInviteLinkAsync($table_name, $workspace_id, $permission, $password = null, $expire_days = null, $description = null, string $contentType = self::contentTypes['createInviteLink'][0])
     {
-        return $this->createInviteLinkAsyncWithHttpInfo($table_name, $workspace_id, $permission, $password, $expire_days, $contentType)
+        return $this->createInviteLinkAsyncWithHttpInfo($table_name, $workspace_id, $permission, $password, $expire_days, $description, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -625,20 +656,21 @@ class SharingLinksApi
      *
      * Create Invite Link
      *
-     * @param  string|null $table_name The name of the table. (optional)
-     * @param  string|null $workspace_id The workspace ID where your base is. (optional)
-     * @param  string|null $permission &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write (optional)
-     * @param  string|null $password (optional)
+     * @param  string $table_name The name of the base. (required)
+     * @param  string $workspace_id The workspace ID where your base is. (required)
+     * @param  string $permission &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). (required)
+     * @param  string|null $password Optional password to protect the invite link. (optional)
      * @param  int|null $expire_days Add expiration period in days. Optional. (optional)
+     * @param  string|null $description Optional description of the invite link. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createInviteLink'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function createInviteLinkAsyncWithHttpInfo($table_name = null, $workspace_id = null, $permission = null, $password = null, $expire_days = null, string $contentType = self::contentTypes['createInviteLink'][0])
+    public function createInviteLinkAsyncWithHttpInfo($table_name, $workspace_id, $permission, $password = null, $expire_days = null, $description = null, string $contentType = self::contentTypes['createInviteLink'][0])
     {
         $returnType = '\SeaTable\Client\User\CreateInviteLink200Response';
-        $request = $this->createInviteLinkRequest($table_name, $workspace_id, $permission, $password, $expire_days, $contentType);
+        $request = $this->createInviteLinkRequest($table_name, $workspace_id, $permission, $password, $expire_days, $description, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -687,20 +719,40 @@ class SharingLinksApi
     /**
      * Create request for operation 'createInviteLink'
      *
-     * @param  string|null $table_name The name of the table. (optional)
-     * @param  string|null $workspace_id The workspace ID where your base is. (optional)
-     * @param  string|null $permission &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write (optional)
-     * @param  string|null $password (optional)
+     * @param  string $table_name The name of the base. (required)
+     * @param  string $workspace_id The workspace ID where your base is. (required)
+     * @param  string $permission &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). (required)
+     * @param  string|null $password Optional password to protect the invite link. (optional)
      * @param  int|null $expire_days Add expiration period in days. Optional. (optional)
+     * @param  string|null $description Optional description of the invite link. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createInviteLink'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function createInviteLinkRequest($table_name = null, $workspace_id = null, $permission = null, $password = null, $expire_days = null, string $contentType = self::contentTypes['createInviteLink'][0])
+    public function createInviteLinkRequest($table_name, $workspace_id, $permission, $password = null, $expire_days = null, $description = null, string $contentType = self::contentTypes['createInviteLink'][0])
     {
 
+        // verify the required parameter 'table_name' is set
+        if ($table_name === null || (is_array($table_name) && count($table_name) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $table_name when calling createInviteLink'
+            );
+        }
 
+        // verify the required parameter 'workspace_id' is set
+        if ($workspace_id === null || (is_array($workspace_id) && count($workspace_id) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $workspace_id when calling createInviteLink'
+            );
+        }
+
+        // verify the required parameter 'permission' is set
+        if ($permission === null || (is_array($permission) && count($permission) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $permission when calling createInviteLink'
+            );
+        }
 
 
 
@@ -725,6 +777,7 @@ class SharingLinksApi
             'permission' => $permission,
             'password' => $password,
             'expire_days' => $expire_days,
+            'description' => $description,
         ]);
 
         $formParams = $formDataProcessor->flatten($formData);

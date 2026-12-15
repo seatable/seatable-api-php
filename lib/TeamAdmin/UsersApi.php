@@ -161,15 +161,17 @@ class UsersApi
      * @param  string|null $name User&#39;s full name. (optional)
      * @param  string|null $password User&#39;s password to login. (optional)
      * @param  bool|null $with_workspace If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. (optional)
+     * @param  bool|null $is_staff Determines if the user account has access to the system administration area. (optional)
+     * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addUser'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \SeaTable\Client\TeamAdmin\AddUser200Response
      */
-    public function addUser($org_id, $email = null, $name = null, $password = null, $with_workspace = null, string $contentType = self::contentTypes['addUser'][0])
+    public function addUser($org_id, $email = null, $name = null, $password = null, $with_workspace = null, $is_staff = null, $id_in_org = null, string $contentType = self::contentTypes['addUser'][0])
     {
-        list($response) = $this->addUserWithHttpInfo($org_id, $email, $name, $password, $with_workspace, $contentType);
+        list($response) = $this->addUserWithHttpInfo($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org, $contentType);
         return $response;
     }
 
@@ -183,15 +185,17 @@ class UsersApi
      * @param  string|null $name User&#39;s full name. (optional)
      * @param  string|null $password User&#39;s password to login. (optional)
      * @param  bool|null $with_workspace If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. (optional)
+     * @param  bool|null $is_staff Determines if the user account has access to the system administration area. (optional)
+     * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addUser'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \SeaTable\Client\TeamAdmin\AddUser200Response, HTTP status code, HTTP response headers (array of strings)
      */
-    public function addUserWithHttpInfo($org_id, $email = null, $name = null, $password = null, $with_workspace = null, string $contentType = self::contentTypes['addUser'][0])
+    public function addUserWithHttpInfo($org_id, $email = null, $name = null, $password = null, $with_workspace = null, $is_staff = null, $id_in_org = null, string $contentType = self::contentTypes['addUser'][0])
     {
-        $request = $this->addUserRequest($org_id, $email, $name, $password, $with_workspace, $contentType);
+        $request = $this->addUserRequest($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -273,14 +277,16 @@ class UsersApi
      * @param  string|null $name User&#39;s full name. (optional)
      * @param  string|null $password User&#39;s password to login. (optional)
      * @param  bool|null $with_workspace If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. (optional)
+     * @param  bool|null $is_staff Determines if the user account has access to the system administration area. (optional)
+     * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function addUserAsync($org_id, $email = null, $name = null, $password = null, $with_workspace = null, string $contentType = self::contentTypes['addUser'][0])
+    public function addUserAsync($org_id, $email = null, $name = null, $password = null, $with_workspace = null, $is_staff = null, $id_in_org = null, string $contentType = self::contentTypes['addUser'][0])
     {
-        return $this->addUserAsyncWithHttpInfo($org_id, $email, $name, $password, $with_workspace, $contentType)
+        return $this->addUserAsyncWithHttpInfo($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -298,15 +304,17 @@ class UsersApi
      * @param  string|null $name User&#39;s full name. (optional)
      * @param  string|null $password User&#39;s password to login. (optional)
      * @param  bool|null $with_workspace If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. (optional)
+     * @param  bool|null $is_staff Determines if the user account has access to the system administration area. (optional)
+     * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function addUserAsyncWithHttpInfo($org_id, $email = null, $name = null, $password = null, $with_workspace = null, string $contentType = self::contentTypes['addUser'][0])
+    public function addUserAsyncWithHttpInfo($org_id, $email = null, $name = null, $password = null, $with_workspace = null, $is_staff = null, $id_in_org = null, string $contentType = self::contentTypes['addUser'][0])
     {
         $returnType = '\SeaTable\Client\TeamAdmin\AddUser200Response';
-        $request = $this->addUserRequest($org_id, $email, $name, $password, $with_workspace, $contentType);
+        $request = $this->addUserRequest($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -360,12 +368,14 @@ class UsersApi
      * @param  string|null $name User&#39;s full name. (optional)
      * @param  string|null $password User&#39;s password to login. (optional)
      * @param  bool|null $with_workspace If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. (optional)
+     * @param  bool|null $is_staff Determines if the user account has access to the system administration area. (optional)
+     * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['addUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function addUserRequest($org_id, $email = null, $name = null, $password = null, $with_workspace = null, string $contentType = self::contentTypes['addUser'][0])
+    public function addUserRequest($org_id, $email = null, $name = null, $password = null, $with_workspace = null, $is_staff = null, $id_in_org = null, string $contentType = self::contentTypes['addUser'][0])
     {
 
         // verify the required parameter 'org_id' is set
@@ -378,6 +388,8 @@ class UsersApi
             throw new \InvalidArgumentException('invalid value for "$org_id" when calling UsersApi.addUser, must be bigger than or equal to 1.');
         }
         
+
+
 
 
 
@@ -409,6 +421,8 @@ class UsersApi
             'name' => $name,
             'password' => $password,
             'with_workspace' => $with_workspace,
+            'is_staff' => $is_staff,
+            'id_in_org' => $id_in_org,
         ]);
 
         $formParams = $formDataProcessor->flatten($formData);
@@ -3079,15 +3093,16 @@ class UsersApi
      * @param  bool|null $is_active Determines the current status of this account. An inactive account can not login anymore. (optional)
      * @param  int|null $quota_total Update their total quota in MB. (optional)
      * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
+     * @param  string|null $password User&#39;s password to login. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateUser'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return \SeaTable\Client\TeamAdmin\UpdateUser200Response
      */
-    public function updateUser($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, string $contentType = self::contentTypes['updateUser'][0])
+    public function updateUser($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, $password = null, string $contentType = self::contentTypes['updateUser'][0])
     {
-        list($response) = $this->updateUserWithHttpInfo($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $contentType);
+        list($response) = $this->updateUserWithHttpInfo($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password, $contentType);
         return $response;
     }
 
@@ -3104,15 +3119,16 @@ class UsersApi
      * @param  bool|null $is_active Determines the current status of this account. An inactive account can not login anymore. (optional)
      * @param  int|null $quota_total Update their total quota in MB. (optional)
      * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
+     * @param  string|null $password User&#39;s password to login. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateUser'] to see the possible values for this operation
      *
      * @throws \SeaTable\Client\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
      * @return array of \SeaTable\Client\TeamAdmin\UpdateUser200Response, HTTP status code, HTTP response headers (array of strings)
      */
-    public function updateUserWithHttpInfo($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, string $contentType = self::contentTypes['updateUser'][0])
+    public function updateUserWithHttpInfo($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, $password = null, string $contentType = self::contentTypes['updateUser'][0])
     {
-        $request = $this->updateUserRequest($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $contentType);
+        $request = $this->updateUserRequest($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password, $contentType);
 
         try {
             $options = $this->createHttpClientOption();
@@ -3197,14 +3213,15 @@ class UsersApi
      * @param  bool|null $is_active Determines the current status of this account. An inactive account can not login anymore. (optional)
      * @param  int|null $quota_total Update their total quota in MB. (optional)
      * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
+     * @param  string|null $password User&#39;s password to login. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function updateUserAsync($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, string $contentType = self::contentTypes['updateUser'][0])
+    public function updateUserAsync($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, $password = null, string $contentType = self::contentTypes['updateUser'][0])
     {
-        return $this->updateUserAsyncWithHttpInfo($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $contentType)
+        return $this->updateUserAsyncWithHttpInfo($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password, $contentType)
             ->then(
                 function ($response) {
                     return $response[0];
@@ -3225,15 +3242,16 @@ class UsersApi
      * @param  bool|null $is_active Determines the current status of this account. An inactive account can not login anymore. (optional)
      * @param  int|null $quota_total Update their total quota in MB. (optional)
      * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
+     * @param  string|null $password User&#39;s password to login. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Promise\PromiseInterface
      */
-    public function updateUserAsyncWithHttpInfo($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, string $contentType = self::contentTypes['updateUser'][0])
+    public function updateUserAsyncWithHttpInfo($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, $password = null, string $contentType = self::contentTypes['updateUser'][0])
     {
         $returnType = '\SeaTable\Client\TeamAdmin\UpdateUser200Response';
-        $request = $this->updateUserRequest($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $contentType);
+        $request = $this->updateUserRequest($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password, $contentType);
 
         return $this->client
             ->sendAsync($request, $this->createHttpClientOption())
@@ -3290,12 +3308,13 @@ class UsersApi
      * @param  bool|null $is_active Determines the current status of this account. An inactive account can not login anymore. (optional)
      * @param  int|null $quota_total Update their total quota in MB. (optional)
      * @param  string|null $id_in_org The team ID of the user, could be a student&#39;s ID or employee ID. String. (optional)
+     * @param  string|null $password User&#39;s password to login. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateUser'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
      */
-    public function updateUserRequest($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, string $contentType = self::contentTypes['updateUser'][0])
+    public function updateUserRequest($org_id, $user_id, $name = null, $contact_email = null, $is_staff = null, $is_active = null, $quota_total = null, $id_in_org = null, $password = null, string $contentType = self::contentTypes['updateUser'][0])
     {
 
         // verify the required parameter 'org_id' is set
@@ -3318,6 +3337,7 @@ class UsersApi
             throw new \InvalidArgumentException("invalid value for \"user_id\" when calling UsersApi.updateUser, must conform to the pattern /^[a-f0-9]{32}(@auth.local)$/.");
         }
         
+
 
 
 
@@ -3361,6 +3381,7 @@ class UsersApi
             'is_active' => $is_active,
             'quota_total' => $quota_total,
             'id_in_org' => $id_in_org,
+            'password' => $password,
         ]);
 
         $formParams = $formDataProcessor->flatten($formData);

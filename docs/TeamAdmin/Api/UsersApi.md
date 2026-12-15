@@ -21,7 +21,7 @@ All URIs are relative to https://cloud.seatable.io, except if the operation defi
 ## `addUser()`
 
 ```php
-addUser($org_id, $email, $name, $password, $with_workspace): \SeaTable\Client\TeamAdmin\AddUser200Response
+addUser($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org): \SeaTable\Client\TeamAdmin\AddUser200Response
 ```
 
 Add User
@@ -45,9 +45,11 @@ $email = 'email_example'; // string | User's contact email to login.
 $name = 'name_example'; // string | User's full name.
 $password = 'password_example'; // string | User's password to login.
 $with_workspace = True; // bool | If a workspace should be automatically created for the user. Optional. `false` by default.
+$is_staff = True; // bool | Determines if the user account has access to the system administration area.
+$id_in_org = 'id_in_org_example'; // string | The team ID of the user, could be a student's ID or employee ID. String.
 
 try {
-    $result = $apiInstance->addUser($org_id, $email, $name, $password, $with_workspace);
+    $result = $apiInstance->addUser($org_id, $email, $name, $password, $with_workspace, $is_staff, $id_in_org);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling UsersApi->addUser: ', $e->getMessage(), PHP_EOL;
@@ -63,6 +65,8 @@ try {
 | **name** | **string**| User&#39;s full name. | [optional] |
 | **password** | **string**| User&#39;s password to login. | [optional] |
 | **with_workspace** | **bool**| If a workspace should be automatically created for the user. Optional. &#x60;false&#x60; by default. | [optional] |
+| **is_staff** | **bool**| Determines if the user account has access to the system administration area. | [optional] |
+| **id_in_org** | **string**| The team ID of the user, could be a student&#39;s ID or employee ID. String. | [optional] |
 
 ### Return type
 
@@ -498,7 +502,7 @@ AccountTokenAuth
 ## `updateUser()`
 
 ```php
-updateUser($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org): \SeaTable\Client\TeamAdmin\UpdateUser200Response
+updateUser($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password): \SeaTable\Client\TeamAdmin\UpdateUser200Response
 ```
 
 Update User
@@ -525,9 +529,10 @@ $is_staff = True; // bool | Determines if the user account has access to the sys
 $is_active = True; // bool | Determines the current status of this account. An inactive account can not login anymore.
 $quota_total = 56; // int | Update their total quota in MB.
 $id_in_org = 'id_in_org_example'; // string | The team ID of the user, could be a student's ID or employee ID. String.
+$password = 'password_example'; // string | User's password to login.
 
 try {
-    $result = $apiInstance->updateUser($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org);
+    $result = $apiInstance->updateUser($org_id, $user_id, $name, $contact_email, $is_staff, $is_active, $quota_total, $id_in_org, $password);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling UsersApi->updateUser: ', $e->getMessage(), PHP_EOL;
@@ -546,6 +551,7 @@ try {
 | **is_active** | **bool**| Determines the current status of this account. An inactive account can not login anymore. | [optional] |
 | **quota_total** | **int**| Update their total quota in MB. | [optional] |
 | **id_in_org** | **string**| The team ID of the user, could be a student&#39;s ID or employee ID. String. | [optional] |
+| **password** | **string**| User&#39;s password to login. | [optional] |
 
 ### Return type
 

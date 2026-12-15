@@ -76,12 +76,12 @@ AccountTokenAuth
 ## `createInviteLink()`
 
 ```php
-createInviteLink($table_name, $workspace_id, $permission, $password, $expire_days): \SeaTable\Client\User\CreateInviteLink200Response
+createInviteLink($table_name, $workspace_id, $permission, $password, $expire_days, $description): \SeaTable\Client\User\CreateInviteLink200Response
 ```
 
 Create Invite Link
 
-Use this request to generate an invite link for your base. See below for the details for the params.  In the **response:**  *   If you have set a password, it won't be returned in the response. As soon as the response code is 200, your password has been successfully set. *   The `token` returned is the invite link's token. You'd need it in other requests like [Delete Invite Link](/reference/deleteinvitelink-1).
+Use this request to generate an invite link for your base. See below for the details for the params. Only the owner of a personal base, or an owner or admin of the group a group base belongs to, can create invite links.  In the **response:**  *   If you have set a password, it won't be returned in the response. As soon as the response code is 200, your password has been successfully set. *   The `token` returned is the invite link's token. You'd need it in other requests like [Delete Invite Link](/reference/deleteinvitelink-1).
 
 ### Example
 
@@ -95,14 +95,15 @@ $apiInstance = new SeaTable\Client\User\SharingLinksApi(
     new GuzzleHttp\Client(),
     $config
 );
-$table_name = 'table_name_example'; // string | The name of the table.
+$table_name = 'table_name_example'; // string | The name of the base.
 $workspace_id = 'workspace_id_example'; // string | The workspace ID where your base is.
-$permission = 'permission_example'; // string | `r` for read only or `rw` for read and write
-$password = 'password_example'; // string
+$permission = 'permission_example'; // string | `r` for read only, `rw` for read and write, or the ID of a custom sharing permission of the base, prefixed with `c-` (e.g. `c-7`).
+$password = 'password_example'; // string | Optional password to protect the invite link.
 $expire_days = 56; // int | Add expiration period in days. Optional.
+$description = 'description_example'; // string | Optional description of the invite link.
 
 try {
-    $result = $apiInstance->createInviteLink($table_name, $workspace_id, $permission, $password, $expire_days);
+    $result = $apiInstance->createInviteLink($table_name, $workspace_id, $permission, $password, $expire_days, $description);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling SharingLinksApi->createInviteLink: ', $e->getMessage(), PHP_EOL;
@@ -113,11 +114,12 @@ try {
 
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **table_name** | **string**| The name of the table. | [optional] |
-| **workspace_id** | **string**| The workspace ID where your base is. | [optional] |
-| **permission** | **string**| &#x60;r&#x60; for read only or &#x60;rw&#x60; for read and write | [optional] |
-| **password** | **string**|  | [optional] |
+| **table_name** | **string**| The name of the base. | |
+| **workspace_id** | **string**| The workspace ID where your base is. | |
+| **permission** | **string**| &#x60;r&#x60; for read only, &#x60;rw&#x60; for read and write, or the ID of a custom sharing permission of the base, prefixed with &#x60;c-&#x60; (e.g. &#x60;c-7&#x60;). | |
+| **password** | **string**| Optional password to protect the invite link. | [optional] |
 | **expire_days** | **int**| Add expiration period in days. Optional. | [optional] |
+| **description** | **string**| Optional description of the invite link. | [optional] |
 
 ### Return type
 

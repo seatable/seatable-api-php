@@ -11,6 +11,8 @@ Name | Type | Description | Notes
 **dtable** | **string** |  | [optional]
 **dtable_id** | **int** |  | [optional]
 **workspace_id** | **int** |  | [optional]
-**expire_date** | **string** |  | [optional]
+**expire_date** | **string** | Empty if the invite link doesn&#39;t expire. | [optional]
 **ctime** | **string** |  | [optional]
+**has_password** | **bool** |  | [optional]
+**description** | **string** |  | [optional]
 

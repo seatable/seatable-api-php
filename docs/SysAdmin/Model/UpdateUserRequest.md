@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **login_id** | **string** | Optional login ID. Valid only if the system configuration allows login ID. | [optional]
 **contact_email** | **string** | The contact email address of the user. | [optional]
 **id_in_org** | **string** | The team ID of the user, could be a student&#39;s ID or employee ID. String. | [optional]
+**phone** | **string** | The phone number of the user. Only 11-digit mobile numbers starting with &#x60;1&#x60; (mainland China format) are accepted. | [optional]
 **unit** | **string** | Business unit. Only valid if the system configuration allows the feature. | [optional]
 **password** | **string** | Login password of the user. | [optional]
 **institution** | **string** | Institution. Only valid if the system configuration allows the feature. | [optional]
